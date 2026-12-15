@@ -2,13 +2,13 @@
 
 ## Overview & Context
 
-This repository accompanies an experiment and article on **AI reuse-based software engineering (SE)**. Instead of matching software assets using crude service names or low-level API signatures, the agent treats **problem requirements** as the primary index for discovering reusable executable solutions.
+Instead of matching software assets using crude service names or low-level API signatures, the agent treats **problem requirements** as the primary index for discovering reusable executable solutions.
 
 Your objective is to evaluate a target problem requirement against a curated catalog of candidate problems, inspect their full specifications via the **LeetCode MCP server**, and identify which existing problem's solution can be reused.
 
 ## Environment & Prerequisites
 
-This workspace relies on the LeetCode MCP server (`@jinzcdev/leetcode-mcp-server`), which is installed globally under the local user account (e.g., via `nvm` or a user-level npm prefix) and configured in `.agents/mcp_config.json`.
+This workspace relies on the LeetCode MCP server (`@jinzcdev/leetcode-mcp-server`), which is installed globally under the local user account (e.g., via `nvm` or a user-level npm prefix).
 
 * Always query the **`leetcode`** MCP server rather than relying on pre-trained memory of problem statements so that the requirement comparison is grounded in the retrieved specifications.
 * If the `leetcode` MCP server is unavailable, prompt the user to ensure `@jinzcdev/leetcode-mcp-server` is installed globally in their user environment (`npm install -g @jinzcdev/leetcode-mcp-server`) and reload the MCP server.
